@@ -3,13 +3,13 @@
     "fund_house": "Edelweiss Mutual Fund",
     "fund_category": "Hybrid",
     "sub_category": "Aggressive Allocation",
-    "fund_manager": "Bharat Lahoti, Kedar Karnik, Rahul Dedhia, Bhavesh Jain",
-    "nav": "₹78.28",
-    "returns_1y": "4.47%",
-    "returns_3y": "13.92%",
-    "returns_5y": "13.78%",
+    "fund_manager": "Kedar Karnik, Bharat Lahoti, Rahul Dedhia, Bhavesh Jain",
+    "nav": "₹78.95",
+    "returns_1y": "5.45%",
+    "returns_3y": "13.86%",
+    "returns_5y": "13.44%",
     "benchmark": "CRISIL Hybrid 35+65 - Agg TR INR",
-    "benchmark_comparison": "1Y: 3.25%, 3Y: 10.29%, 5Y: 9.15%",
+    "benchmark_comparison": "1Y: 3.32%, 3Y: 10.21%, 5Y: 9.05%",
     "alpha": "3.58",
     "risk_rating": "Very High Risk",
     "sharpe_ratio": "0.57",
@@ -19,5 +19,5 @@
     "min_investment": "₹100/₹100",
     "lock_in_period": "No Lock-in",
     "source_url": "https://www.indmoney.com/mutual-funds/edelweiss-aggressive-hybrid-direct-plan-growth-option-4633",
-    "scraped_at": "2026-11-24T12:13:17.107932"
+    "scraped_at": "2026-11-26T10:40:09.628443"
 }
