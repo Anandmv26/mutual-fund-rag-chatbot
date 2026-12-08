@@ -3,13 +3,13 @@
     "fund_house": "Kotak Mutual Fund",
     "fund_category": "Hybrid",
     "sub_category": "Fund Of Funds",
-    "fund_manager": "Abhishek Bisen, Devender Singhal",
-    "nav": "₹270.34",
-    "returns_1y": "-0.54%",
-    "returns_3y": "12.82%",
-    "returns_5y": "13.89%",
+    "fund_manager": "Devender Singhal, Abhishek Bisen",
+    "nav": "₹273.42",
+    "returns_1y": "-0.82%",
+    "returns_3y": "12.35%",
+    "returns_5y": "13.85%",
     "benchmark": "Nifty 50 TR INR",
-    "benchmark_comparison": "1Y: 4.45%, 3Y: 8.75%, 5Y: 7.75%",
+    "benchmark_comparison": "1Y: 4.03%, 3Y: 8.53%, 5Y: 7.76%",
     "alpha": "--",
     "risk_rating": "Very High Risk",
     "sharpe_ratio": "0.62",
@@ -19,5 +19,5 @@
     "min_investment": "₹100/₹100",
     "lock_in_period": "No Lock-in",
     "source_url": "https://www.indmoney.com/mutual-funds/kotak-multi-asset-omni-fof-direct-growth-3723",
-    "scraped_at": "2026-12-05T10:22:43.658690"
+    "scraped_at": "2026-12-08T13:00:14.982084"
 }
