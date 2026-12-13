@@ -3,13 +3,13 @@
     "fund_house": "ICICI Mutual Fund",
     "fund_category": "Debt",
     "sub_category": "Credit Risk",
-    "fund_manager": "Manish Banthia, Akhil Kakkar",
+    "fund_manager": "Akhil Kakkar, Manish Banthia",
     "nav": "₹39.16",
     "returns_1y": "7.05%",
     "returns_3y": "8.87%",
     "returns_5y": "7.95%",
     "benchmark": "CRISIL Credit Risk Debt TR INR",
-    "benchmark_comparison": "1Y: 6.99%, 3Y: 7.66%, 5Y: 8.56%",
+    "benchmark_comparison": "1Y: 7.03%, 3Y: 7.68%, 5Y: 8.58%",
     "alpha": "2.22",
     "risk_rating": "Very High Risk",
     "sharpe_ratio": "1.87",
@@ -19,5 +19,5 @@
     "min_investment": "₹100/₹100",
     "lock_in_period": "No Lock-in",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-credit-risk-fund-direct-plan-growth-378",
-    "scraped_at": "2026-12-12T16:42:36.483573"
+    "scraped_at": "2026-12-13T15:45:15.099315"
 }
